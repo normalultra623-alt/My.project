@@ -1,0 +1,26 @@
+{% extends 'layout.html' %}
+
+{% block main %}
+
+{% static '' %}
+
+<section class="section" style="padding-top:50px;">
+  <div class="container">
+    <div class="breadcrumb text-center" style="margin-bottom:20px;"><a href="home.html">Ana Səhifə</a> / <a href="blog.html">Bloq</a> / Məqalə</div>
+    <div id="articleContainer">
+      <!-- Populated dynamically via script.js based on ?id= query param -->
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--white);">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Əlaqəli Yazılar</div>
+      <h2>Bunları da Oxumaq İstəyə Bilərsiniz</h2>
+    </div>
+    <div class="grid-3" id="relatedPosts"></div>
+  </div>
+</section>
+
+{% endblock main %}

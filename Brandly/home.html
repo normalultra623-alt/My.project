@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brandly — Ana Səhifə</title> 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  {% block main %}
+  
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="fade-in">
+        <div class="section-tag">Modern Frontend Template</div>
+        <h1>Biznesinizi <span class="highlight">Rəqəmsal</span> Dünyada İrəli Aparın</h1>
+        <p>Brandly — sadə, sürətli və müasir dizaynlı frontend şablonu ilə saytınızı bir neçə dəqiqəyə hazırlayın. Heç bir mürəkkəb framework yoxdur, yalnız təmiz HTML, CSS və JavaScript.</p>
+        <div class="hero-actions">
+          <a href="register.html" class="btn btn-primary">Pulsuz Başla</a>
+          <a href="about.html" class="btn btn-outline">Daha Ətraflı</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><h3>10K+</h3><span>Məmnun İstifadəçi</span></div>
+          <div class="stat"><h3>250+</h3><span>Tamamlanmış Layihə</span></div>
+          <div class="stat"><h3>4.9/5</h3><span>Orta Reytinq</span></div>
+        </div>
+      </div>
+      <div class="hero-media fade-in">
+        <img src="https://images.pexels.com/photos/5313182/pexels-photo-5313182.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Modern komanda">
+      </div>
+    </div>
+  </section>
+  
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-tag">Xüsusiyyətlər</div>
+        <h2>Niyə Brandly-ni Seçməlisiniz?</h2>
+        <p>Layihələriniz üçün lazım olan bütün əsas funksiyalar tək bir şablonda birləşdirilib.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="icon">⚡</div>
+          <h3>Sürətli Performans</h3>
+          <p>Yüngül kod strukturu sayəsində saytınız ildırım sürəti ilə yüklənir və istifadəçi təcrübəsini artırır.</p>
+        </div>
+        <div class="card">
+          <div class="icon">📱</div>
+          <h3>Tam Responsiv</h3>
+          <p>Mobil, planşet və masaüstü — bütün cihazlarda mükəmməl görünüş və funksionallıq təmin edilir.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🎨</div>
+          <h3>Müasir Dizayn</h3>
+          <p>Təmiz xətlər, rahat rəng palitrası və zərif animasiyalarla peşəkar görünüş qazanın.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🔒</div>
+          <h3>Təhlükəsiz Giriş</h3>
+          <p>Hazır login və qeydiyyat formaları ilə istifadəçi autentifikasiyasını asanlıqla inteqrasiya edin.</p>
+        </div>
+        <div class="card">
+          <div class="icon">📝</div>
+          <h3>Dinamik Bloq</h3>
+          <p>JavaScript əsaslı bloq sistemi ilə məzmununuzu asanlıqla idarə edin və nümayiş etdirin.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🛠️</div>
+          <h3>Asan Fərdiləşdirmə</h3>
+          <p>Sadə və təmiz kod strukturu sayəsində layihəni öz ehtiyaclarınıza uyğunlaşdırmaq çox asandır.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section class="section" style="background:var(--white);">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-tag">Bloq</div>
+        <h2>Ən Son Yazılarımız</h2>
+        <p>Dizayn, texnologiya və biznes haqqında faydalı məqalələrimizə göz atın.</p>
+      </div>
+      <div class="grid-3" id="homeBlogPreview">
+        <article class="blog-card">
+          <a href="blog-detail.html?id=1" class="thumb"><img src="https://images.pexels.com/photos/5052875/pexels-photo-5052875.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Dizayn"></a>
+          <div class="content">
+            <span class="tag-pill">Dizayn</span>
+            <h3><a href="blog-detail.html?id=1">Modern Veb Dizaynın 10 Əsas Prinsipi</a></h3>
+            <p>Müasir istifadəçi interfeysi yaratmaq üçün bilməli olduğunuz əsas prinsiplər.</p>
+            <a href="blog-detail.html?id=1" class="read-more">Daha çox oxu</a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <a href="blog-detail.html?id=2" class="thumb"><img src="https://images.pexels.com/photos/5052851/pexels-photo-5052851.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Proqramlaşdırma"></a>
+          <div class="content">
+            <span class="tag-pill">Proqramlaşdırma</span>
+            <h3><a href="blog-detail.html?id=2">JavaScript ilə Effektiv Kod Yazmağın Sirri</a></h3>
+            <p>Təmiz, sürətli və saxlanması asan JavaScript kodu yazmaq üçün məsləhətlər.</p>
+            <a href="blog-detail.html?id=2" class="read-more">Daha çox oxu</a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <a href="blog-detail.html?id=3" class="thumb"><img src="https://images.pexels.com/photos/7693689/pexels-photo-7693689.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Marketinq"></a>
+          <div class="content">
+            <span class="tag-pill">Marketinq</span>
+            <h3><a href="blog-detail.html?id=3">Uğurlu Marka Yaratmağın Yol Xəritəsi</a></h3>
+            <p>Güclü bir marka kimliyi yaratmaq üçün addım-addım strategiya bələdçisi.</p>
+            <a href="blog-detail.html?id=3" class="read-more">Daha çox oxu</a>
+          </div>
+        </article>
+      </div>
+      <div class="text-center mt-40">
+        <a href="blog.html" class="btn btn-outline">Bütün Yazılara Bax</a>
+      </div>
+    </div>
+  </section>
+  
+  <section class="section">
+    <div class="container">
+      <div class="cta-section">
+        <h2>Bu Gün Rəqəmsal Səyahətinizə Başlayın</h2>
+        <p>Minlərlə istifadəçi artıq Brandly ilə layihələrini uğurla həyata keçirir. Siz də qoşulun!</p>
+        <div class="cta-actions">
+          <a href="register.html" class="btn btn-white">İndi Qeydiyyatdan Keç</a>
+          <a href="contact.html" class="btn" style="border:2px solid rgba(255,255,255,0.5); color:#fff;">Bizimlə Əlaqə</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  {% endblock main %}
+  
+
+
+

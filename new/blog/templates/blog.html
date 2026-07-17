@@ -1,0 +1,53 @@
+{% extends 'layout.html' %}
+
+
+{% block main %}
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="home.html">Ana Səhifə</a> / Bloq</div>
+    <h1>Bloq və Xəbərlər</h1>
+    <p style="color:var(--gray-500);max-width:560px;margin:0 auto;">Dizayn, texnologiya, marketinq və biznes haqqında ən son məqalələrimizi kəşf edin.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+
+    <div style="max-width:480px;margin:0 auto 40px;">
+      <div class="input-wrap">
+        <span class="field-icon">🔍</span>
+        <input type="text" id="blogSearch" class="form-control" placeholder="Məqalə axtar...">
+      </div>
+    </div>
+
+    <div class="blog-filters">
+      <button class="filter-btn active" data-category="all">Hamısı</button>
+      <button class="filter-btn" data-category="Dizayn">Dizayn</button>
+      <button class="filter-btn" data-category="Proqramlaşdırma">Proqramlaşdırma</button>
+      <button class="filter-btn" data-category="Marketinq">Marketinq</button>
+      <button class="filter-btn" data-category="Məhsuldarlıq">Məhsuldarlıq</button>
+      <button class="filter-btn" data-category="Biznes">Biznes</button>
+    </div>
+
+    <div class="grid-3" id="blogGrid">
+      <!-- Populated dynamically via script.js -->
+    </div>
+
+  </div>
+</section>
+
+<section class="section" style="background:var(--white);">
+  <div class="container">
+    <div class="cta-section">
+      <h2>Yeniliklərdən Xəbərdar Olun</h2>
+      <p>Ən son məqalələrimizi qaçırmamaq üçün bülletenimizə abunə olun.</p>
+      <form style="display:flex;gap:12px;max-width:440px;margin:0 auto;flex-wrap:wrap;justify-content:center;" onsubmit="event.preventDefault(); showToast('Abunəliyiniz təsdiqləndi!');">
+        <input type="email" required placeholder="E-poçt ünvanınız" style="flex:1;min-width:220px;padding:13px 18px;border-radius:10px;border:none;font-size:0.95rem;">
+        <button type="submit" class="btn btn-white">Abunə Ol</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+{% endblock main %}

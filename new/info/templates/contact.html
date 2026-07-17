@@ -1,0 +1,102 @@
+{% extends 'layout.html' %}
+
+{% block main %}
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="home.html">Ana Səhifə</a> / Əlaqə</div>
+    <h1>Bizimlə Əlaqə Saxlayın</h1>
+    <p style="color:var(--gray-500);max-width:560px;margin:0 auto;">Sualınız var? Komandamız sizə kömək etməkdən məmnun olar. Aşağıdakı formu doldurun və ya birbaşa bizimlə əlaqə saxlayın.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container contact-grid">
+
+    <div class="contact-info-card fade-in">
+      <h3>Əlaqə Məlumatları</h3>
+      <p class="lead">Bizə istənilən kanaldan müraciət edə bilərsiniz, ən qısa zamanda cavab veririk.</p>
+
+      <div class="contact-item">
+        <div class="ic">📍</div>
+        <div><h4>Ünvan</h4><p>Nizami küç. 203, Bakı, Azərbaycan</p></div>
+      </div>
+      <div class="contact-item">
+        <div class="ic">📞</div>
+        <div><h4>Telefon</h4><p>+994 12 345 67 89</p></div>
+      </div>
+      <div class="contact-item">
+        <div class="ic">✉️</div>
+        <div><h4>E-poçt</h4><p>info@brandly.az</p></div>
+      </div>
+      <div class="contact-item">
+        <div class="ic">🕐</div>
+        <div><h4>İş Saatları</h4><p>B.e - Cümə: 09:00 - 18:00</p></div>
+      </div>
+
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook">📘</a>
+        <a href="#" aria-label="Instagram">📷</a>
+        <a href="#" aria-label="Twitter">🐦</a>
+        <a href="#" aria-label="LinkedIn">💼</a>
+      </div>
+    </div>
+
+    <div class="contact-form-card fade-in">
+      <h3 style="margin-bottom:6px;">Mesaj Göndərin</h3>
+      <p style="color:var(--gray-500);margin-bottom:26px;font-size:0.95rem;">Formu doldurun, komandamız 24 saat ərzində sizinlə əlaqə saxlayacaq.</p>
+
+      <div class="form-success" id="contactSuccess">✅ Mesajınız uğurla göndərildi. Təşəkkür edirik!</div>
+
+      <form id="contactForm" novalidate>
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label for="contactName">Ad Soyad</label>
+            <div class="input-wrap">
+              <span class="field-icon">👤</span>
+              <input type="text" id="contactName" class="form-control" placeholder="Adınız">
+            </div>
+            <span class="error-msg" id="contactNameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="contactEmail">E-poçt</label>
+            <div class="input-wrap">
+              <span class="field-icon">✉️</span>
+              <input type="email" id="contactEmail" class="form-control" placeholder="siz@nümunə.com">
+            </div>
+            <span class="error-msg" id="contactEmailError"></span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="contactSubject">Mövzu</label>
+          <div class="input-wrap">
+            <span class="field-icon">🏷️</span>
+            <input type="text" id="contactSubject" class="form-control" placeholder="Mesajınızın mövzusu">
+          </div>
+          <span class="error-msg" id="contactSubjectError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="contactMessage">Mesaj</label>
+          <textarea id="contactMessage" class="form-control" placeholder="Mesajınızı bura yazın..."></textarea>
+          <span class="error-msg" id="contactMessageError"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Mesajı Göndər</button>
+      </form>
+    </div>
+
+  </div>
+
+  <div class="container">
+    <div class="map-wrap">
+      <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=49.8%2C40.36%2C49.9%2C40.42&layer=mapnik" title="Xəritə"></iframe>
+    </div>
+  </div>
+</section>
+
+{% endblock main %}
+
+
+
